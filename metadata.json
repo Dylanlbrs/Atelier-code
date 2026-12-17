@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Code",
+  "description": "Environnement interactif pour apprendre à programmer avec cours guidés, éditeur de code et prévisualisation en direct.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
